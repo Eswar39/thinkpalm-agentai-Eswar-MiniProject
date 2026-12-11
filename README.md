@@ -8,7 +8,7 @@ Autonomous AI Assistant for Telco Test Generation & Gap Analysis built for the A
 - **Coverage-Gap Report**: Automatically analyzes boundary values, timeout/retry paths, and malformed payloads in Markdown format.
 
 ## Tech Stack
-- Python, Google GenAI SDK (`gemini-2.5-flash`), Playwright, Streamlit, Google Colab, GitHub.
+- Python, Google GenAI SDK (`gemini-3.8-flash`), Playwright, Streamlit, Google Colab, GitHub.
 
 ## Project Structure
 - `app.py`: Streamlit user interface.
